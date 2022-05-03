@@ -12,4 +12,9 @@
 ## 직군-데이터프로덕트 데이터엔지니어
 ![image](https://user-images.githubusercontent.com/102509858/166408002-848a5bab-8e66-416b-8118-6cacab4bc33b.png)
 
+## 4. 토스뱅크
+## 직군-데이터사이언티스트
+![image](https://user-images.githubusercontent.com/102509858/166408470-f21c8727-d6ae-4b12-aec1-cc43baa63e6b.png)
+
+
 
